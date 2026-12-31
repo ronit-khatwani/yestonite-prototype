@@ -1,0 +1,2 @@
+# Independent event discovery concept
+Run npm install and npm run start. Filter events, save favorites, expand details, confirm or cancel a simulated RSVP. No real events, backend, payments or bookings. Manual runtime testing pending.
